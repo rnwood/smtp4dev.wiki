@@ -1,3 +1,7 @@
+> **✨Many of the basic settings can be edited in the UI** 
+>
+> To configure, simply start up smtp4dev and click the settings icon at the top-right of the screen.
+
 smtp4dev configuration can be performed via the `appsettings.json` file, environment variables and command-line arguments. 
 
 Some recently added options may not be reflected here.
@@ -5,7 +9,7 @@ For the latest information run smtp4dev with `--help` for information or see the
 
 ## Configuration Files
 
-You can find the configuration file at `<installlocation>\appsettings.json`. This file is included in every release and so may be overwritten when you update. To avoid this, create a configuration file at `{AppData}/smtp4dev/appsettings.json` (see below) and make your customisations there.
+You can find the configuration file at `<installlocation>/appsettings.json`. This file is included in every release and so may be overwritten when you update. To avoid this, create a configuration file at `{AppData}/smtp4dev/appsettings.json` (see below) and make your customisations there.
 
 Version 3.1.2 onwards will automatically reload and apply any edits to the configuration file without restarting. For previous versions, you will need to restart the app to get the new changes to apply.
 
