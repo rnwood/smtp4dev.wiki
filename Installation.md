@@ -78,7 +78,9 @@ sc.exe create Smtp4dev binPath= "{PathToExe} --service"
 
 Make sure you have installed the [ASP.NET Core Runtime - Windows Hosting Bundle](https://dotnet.microsoft.com/permalink/dotnetcore-current-windows-runtime-bundle-installer) so that IIS can host ASP.NET Core apps.
 
-Download a smtp4dev release and unzip. You must pick the `win-x64` version.
+Also make sure the [IIS application pre-initialisation feature is installed](https://learn.microsoft.com/en-us/iis/get-started/whats-new-in-iis-8/iis-80-application-initialization#step-by-step-instructions).
+
+Download a smtp4dev release and unzip. You must pick the `win-x64` or `win-arm64` version depending on your processor architecture.
 
 Create a site in IIS and set the root path to where you unzipped smtp4dev (do not point at `wwwroot` or `ClientApp`). You can also host in a virtual directory under another site, but don't forget to convert the directory to an application.
 
@@ -89,6 +91,7 @@ Edit the application pool advanced settings and ensure:
 - 'Start Mode' is set to 'AlwaysRunning'
 - 'Idle Time-out (minutes)' is set to '0'
 - Recycling > 'Regular Time Interval (minutes)' is set to '0'
+- 'Preload enabled' is set to 'True'.
 
 You can then access the site via the ports/hostname set in bindings that are set in IIS. If you see an error check the `Application` event log for details and you'll see any errors output from IIS.
 
