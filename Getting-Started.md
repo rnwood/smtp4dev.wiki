@@ -1,5 +1,3 @@
-## Getting Started
-
 1. **Install smtp4dev** [by following the instruction here](https://github.com/rnwood/smtp4dev/wiki/Installation)
   
 2. **Run `Rnwood.Smtp4dev(.exe)`** (or if using the .NET tool or docker, it's different - see the link above)
