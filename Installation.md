@@ -1,37 +1,6 @@
-## How to run smtp4dev as a dotnet global tool
-
-If you're using the .NET 8+ SDK you can install smtp4dev as a global tool using the following command:
-```
-dotnet tool install -g Rnwood.Smtp4dev
-```
-The above will install the most recent non pre-release version.
-
-If you want to use the pre-release development versions, add `--prerelease`
-
-Then you can start smtp4dev by running
-```
-smtp4dev
-```
-
-
-## How to run smtp4dev in Docker
-Docker images for both Windows and Linux are available. To run with the web interface on port 3000 and SMTP on port 2525:
-
-```
-docker run --rm -it -p 3000:80 -p 2525:25 rnwood/smtp4dev
-```
-Remove `--rm -it` if you want to leave smtp4dev running in the background, otherwise it will run until you hit CTRL+C.
-
-The above will install the most recent non pre-release version. If you want to use the pre-release development versions use ``rnwood/smtp4dev:prerelease``. Both 'latest' and 'prerelease' are cross platform tag which will work on either Windows x64 or Linux x64. To see the full list of available tags [see the Docker hub page for smtp4dev](https://hub.docker.com/r/rnwood/smtp4dev/tags/).
-
-The folder ``/smtp4dev`` will be used for the database and auto-generated TLS certificate. You can mount a directory outside of the container here for peristent storage.
-
-[An example `docker-compose.yml` can be found here.](https://github.com/rnwood/smtp4dev/blob/master/docker-compose.yml)
-
-
 ## Downloading from github releases 
 
-If you don't want to use the dotnet global tool or Docker, you can download a standalone (or .NET Core runtime dependent) release from github.
+If you don't want to use the dotnet global tool or Docker (see below if you know what those mean), you can download a standalone (or .NET Core runtime dependent) release from github.
 
 - Download [a release](https://github.com/rnwood/smtp4dev/releases) and unzip. To choose the right file, refer to the table below:
 
@@ -57,6 +26,38 @@ Once the service is running, access to the app's interface via a browser.
 - The default port is 5000, open your browser at `http://localhost:5000`. 
 
 To run the webserver on a different port or make it listen on interfaces other than loopback, add the command line arg `--urls "http://0.0.0.0:5001/"` when starting the executable.
+
+## How to run smtp4dev as a dotnet global tool
+
+If you're using the .NET 8+ SDK you can install smtp4dev as a global tool using the following command:
+```
+dotnet tool install -g Rnwood.Smtp4dev
+```
+The above will install the most recent non pre-release version.
+
+If you want to use the pre-release development versions, add `--prerelease`
+
+Then you can start smtp4dev by running
+```
+smtp4dev
+```
+
+## How to run smtp4dev in Docker
+Docker images for both Windows and Linux are available. To run with the web interface on port 3000 and SMTP on port 2525:
+
+```
+docker run --rm -it -p 3000:80 -p 2525:25 rnwood/smtp4dev
+```
+Remove `--rm -it` if you want to leave smtp4dev running in the background, otherwise it will run until you hit CTRL+C.
+
+The above will install the most recent non pre-release version. If you want to use the pre-release development versions use ``rnwood/smtp4dev:prerelease``. Both 'latest' and 'prerelease' are cross platform tag which will work on either Windows x64 or Linux x64. To see the full list of available tags [see the Docker hub page for smtp4dev](https://hub.docker.com/r/rnwood/smtp4dev/tags/).
+
+The folder ``/smtp4dev`` will be used for the database and auto-generated TLS certificate. You can mount a directory outside of the container here for peristent storage.
+
+[An example `docker-compose.yml` can be found here.](https://github.com/rnwood/smtp4dev/blob/master/docker-compose.yml)
+
+
+
 
 ## How to run smtp4dev as a Windows service
 
