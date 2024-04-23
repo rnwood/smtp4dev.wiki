@@ -8,7 +8,7 @@ Look for the following options in your program/platform
 | SMTP port number | `25` (or the port you have chosen for SMTP server in smtp4dev) | 
 | SSL/TLS, Secure connection, Encryption | `Off` or `Not required` etc |
 | Authentication | `Off`. See below.
-| Username/Password | Authentication is not required, but will be accepted with any credentials if your client insists on their configuration. Alternatively you can turn on the `Require Authentication` (SMTP) option in the smtp4dev options and set up a user, then use the username password you set up here.
+| Username/Password | Authentication is not required, but will be accepted with any credentials if your client insists on this. Alternatively you can turn on the `Require Authentication` (SMTP) option in the smtp4dev options and set up a user, then use the username password you set up here.
 
 
 This is valid for the default configuration for smtp4dev. [See configuration information](Configuration) for information on how to check and change this including how to enable SSL/TLS.
