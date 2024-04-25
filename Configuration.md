@@ -41,9 +41,9 @@ Note that this will vary by version of smtp4dev, so for best results, open the s
 
 All the values from `appsettings.json` can be overridden by environment variables.
 
-Set environmment variables in the format:
-* `"ServerOptions:HostName"` (Windows) 
-* or `"ServerOptions__HostName"` (Other platforms)
+Set environmment variables in the format: `ServerOptions__HostName`.
+
+For arrays, use the format `ServerOptions__Users__0__User` where `Users` is the property holding the array, `0` is the index of the item and `User` is one of the properties of that item.
 
 ## Command Line Options
 
