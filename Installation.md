@@ -18,7 +18,7 @@ If you don't want to use the dotnet global tool or Docker (see below if you know
 
 - Edit ``appsettings.json`` and set the port number you want the SMTP server to listen on.
 
-- Run `Rnwood.Smtp4dev` (`.exe` on Windows). (If you downloaded the ``noruntime`` version, you need the .NET Core 3.1 (.NET 6.0 if using smtp4dev version >= 3.2.x) runtime on your machine and you should execute ``dotnet Rnwood.Smtpdev.dll`` to run it.)
+- Run `Rnwood.Smtp4dev` (`.exe` on Windows). (If you downloaded the ``noruntime`` version, you need the .NET Core 3.1 (.NET 6.0 if using smtp4dev version >= 3.2.x) runtime on your machine and you should execute ``dotnet Rnwood.Smtp4dev.dll`` to run it.)
 
 ### Accessing the Web User Interface
 Once the service is running, access to the app's interface via a browser.
