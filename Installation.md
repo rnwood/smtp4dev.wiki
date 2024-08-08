@@ -81,7 +81,7 @@ Make sure you have installed the [ASP.NET Core Runtime - Windows Hosting Bundle]
 
 Also make sure the [IIS application pre-initialisation feature is installed](https://learn.microsoft.com/en-us/iis/get-started/whats-new-in-iis-8/iis-80-application-initialization#step-by-step-instructions).
 
-Download a smtp4dev release and unzip. You must pick the `win-x64` or `win-arm64` version depending on your processor architecture.
+Download a smtp4dev release and unzip. You must pick the `noruntime` version.
 
 Create a site in IIS and set the root path to where you unzipped smtp4dev (do not point at `wwwroot` or `ClientApp`). You can also host in a virtual directory under another site, but don't forget to convert the directory to an application.
 
