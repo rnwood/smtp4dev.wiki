@@ -1,8 +1,7 @@
 smtp4dev is available via the following distribution methods:
-
-[Docker/OCI container images](#how-to-run-smtp4dev-in-docker) - Linux and Windows images available.
-[.net SDK tool](#how-to-run-smtp4dev-as-a-dotnet-global-tool) - recommended for Mac OS users.
-[Binaries or .net runtime dependent download from Github releases](#downloading-from-github-releases)
+- [Docker/OCI container images](#how-to-run-smtp4dev-in-docker) - Linux and Windows images available.
+- [.net SDK tool](#how-to-run-smtp4dev-as-a-dotnet-global-tool) - recommended for Mac OS users.
+- [Binaries or .net runtime dependent download from Github releases](#downloading-from-github-releases)
 
 
 ## Downloading from github releases 
