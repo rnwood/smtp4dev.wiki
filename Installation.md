@@ -1,3 +1,10 @@
+smtp4dev is available via the following distribution methods:
+
+[Docker/OCI container images](#how-to-run-smtp4dev-in-docker) - Linux and Windows images available.
+[.net SDK tool](#how-to-run-smtp4dev-as-a-dotnet-global-tool) - recommended for Mac OS users.
+[Binaries or .net runtime dependent download from Github releases](#downloading-from-github-releases)
+
+
 ## Downloading from github releases 
 
 If you don't want to use the dotnet global tool or Docker (see below if you know what those mean), you can download a standalone (or .NET Core runtime dependent) release from github.
@@ -11,7 +18,6 @@ If you don't want to use the dotnet global tool or Docker (see below if you know
 | Rnwood.Smtp4dev-linux-x64 | Linux x64 (Intel 64 bit) binary standalone |
 | Rnwood.Smtp4dev-linux-musl-x64 | Linux x64 (Intel 64 bit) binary standalone for MUSL based distros (Alpine Linux) |
 |Rnwood.Smtp4dev-linux-arm | Linux ARM (Intel 32 bit) binary standalone |
-| Rnwood.Smtp4dev-osx-x64 | Currently unavailable due to changes in OSX that force signing. |
 | Rnwood.Smtp4dev-win-arm | Windows ARM 32-bit binary standalone |
 
 - On Linux `chmod +x` the `Rnwood.Smtp4dev` file to make it executable
@@ -29,7 +35,7 @@ To run the webserver on a different port or make it listen on interfaces other t
 
 ## How to run smtp4dev as a dotnet global tool
 
-If you're using the .NET 8+ SDK you can install smtp4dev as a global tool using the following command:
+If you're using the [.NET 8+ SDK](https://dotnet.microsoft.com/en-us/download/dotnet/latest) you can install smtp4dev as a global tool using the following command:
 ```
 dotnet tool install -g Rnwood.Smtp4dev
 ```
