@@ -3,7 +3,7 @@ smtp4dev is available via the following distribution methods:
 - [.net SDK tool](#how-to-run-smtp4dev-as-a-dotnet-global-tool) - *recommended for Mac OS users* and available on any platform where .NET SDK is available.
 - [Download from Github releases](#downloading-from-github-releases) - binaries available for Windows and Linux, and platform independent download avalable for any platform where .NET runtime is available.
 
-See [Getting Started](Getting Started) for info on how to use it once you have installed and started smtp4dev.
+See [Getting Started](/Getting Started) for info on how to use it once you have installed and started smtp4dev.
 
 
 ## Downloading from github releases 
