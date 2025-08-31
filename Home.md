@@ -1,1 +1,1 @@
-See [Getting Started](Getting-Started)
+All docs have now moved to [the docs folder in the repo](https://github.com/rnwood/smtp4dev/tree/master/docs)
